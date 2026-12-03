@@ -1,0 +1,73 @@
+{
+  "status": "REVIEW",
+  "total": 8,
+  "eligible": 3,
+  "area_gaps": 2,
+  "coverage": [
+    {
+      "floor": "F1",
+      "zone": "Atrium",
+      "valid": 2,
+      "minimum": 2,
+      "shortfall": 0
+    },
+    {
+      "floor": "F1",
+      "zone": "East Gallery",
+      "valid": 1,
+      "minimum": 2,
+      "shortfall": 1
+    },
+    {
+      "floor": "F2",
+      "zone": "Print Room",
+      "valid": 0,
+      "minimum": 1,
+      "shortfall": 1
+    }
+  ],
+  "rejected": [
+    {
+      "row": 4,
+      "id": "s04",
+      "reasons": [
+        "MISSING_MODALITIES"
+      ],
+      "missing": [
+        "photo"
+      ]
+    },
+    {
+      "row": 5,
+      "id": "s05",
+      "reasons": [
+        "WRONG_FLOOR"
+      ],
+      "missing": []
+    },
+    {
+      "row": 6,
+      "id": "s06",
+      "reasons": [
+        "UNKNOWN_ZONE"
+      ],
+      "missing": []
+    },
+    {
+      "row": 7,
+      "id": "s07",
+      "reasons": [
+        "DUPLICATE_ID"
+      ],
+      "missing": []
+    },
+    {
+      "row": 8,
+      "id": "s07",
+      "reasons": [
+        "DUPLICATE_ID"
+      ],
+      "missing": []
+    }
+  ]
+}

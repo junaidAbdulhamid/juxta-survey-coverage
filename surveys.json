@@ -1,0 +1,12 @@
+{
+  "surveys": [
+    {"id":"s01","floor":"F1","zone":"Atrium","modalities":["checklist","photo"]},
+    {"id":"s02","floor":"F1","zone":"Atrium","modalities":["checklist","photo"]},
+    {"id":"s03","floor":"F1","zone":"East Gallery","modalities":["checklist","photo"]},
+    {"id":"s04","floor":"F1","zone":"East Gallery","modalities":["checklist"]},
+    {"id":"s05","floor":"F1","zone":"Print Room","modalities":["checklist","photo"]},
+    {"id":"s06","floor":"F1","zone":"Blue Gallery","modalities":["checklist","photo"]},
+    {"id":"s07","floor":"F2","zone":"Print Room","modalities":["checklist","photo"]},
+    {"id":"s07","floor":"F2","zone":"Print Room","modalities":["checklist","photo"]}
+  ]
+}

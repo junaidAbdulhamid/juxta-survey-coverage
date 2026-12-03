@@ -1,0 +1,7 @@
+{
+  "areas": [
+    {"floor":"F1","zone":"Atrium","minimum":2,"required":["checklist","photo"]},
+    {"floor":"F1","zone":"East Gallery","minimum":2,"required":["checklist","photo"]},
+    {"floor":"F2","zone":"Print Room","minimum":1,"required":["checklist","photo"]}
+  ]
+}
